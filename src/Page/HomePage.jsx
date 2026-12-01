@@ -2,6 +2,7 @@ import React from 'react'
 import Nabvar from "../Components/Shared/Nabvar"
 import HomeBanner from '../Components/HomePage/HomeBanner'
 import HomeCategory from '../Components/HomePage/HomeCategory'
+import BestAndRecomandedBooks from '../Components/HomePage/BestAndRecomandedBooks'
 
 const HomePage = () => {
     return (
@@ -12,6 +13,7 @@ const HomePage = () => {
                 <hr className="border-line" />
             </div>
             <HomeCategory />
+            <BestAndRecomandedBooks />
         </div>
     )
 }
